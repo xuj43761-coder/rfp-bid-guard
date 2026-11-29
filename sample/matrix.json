@@ -1,0 +1,156 @@
+[
+  {
+    "id": "R01",
+    "category": "Eligibility",
+    "severity": "Disqualifier",
+    "page": 1,
+    "section": "1.1",
+    "requirement": "Two qualifying production deployments",
+    "verbatim_quote": "The prime respondent must provide two production SaaS service desk deployments of at least 100 named agents, each accepted within the 36 months preceding the submission deadline.",
+    "required_proof": "Two acceptance records and a summary of agent counts, dates, and the prime role.",
+    "go_no_go": "No-Go if either deployment fails the size, timing, or prime-role test."
+  },
+  {
+    "id": "R02",
+    "category": "Eligibility",
+    "severity": "Evidence Needed",
+    "page": 1,
+    "section": "1.2",
+    "requirement": "Document each deployment and reference",
+    "verbatim_quote": "For each qualifying deployment, provide the acceptance month, named agent count, prime respondent role, and a customer-approved reference contact.",
+    "required_proof": "Acceptance month, named agent count, statement of prime role, and customer-approved contact per deployment.",
+    "go_no_go": "Hold for reference owner review until both records are complete."
+  },
+  {
+    "id": "R03",
+    "category": "Eligibility",
+    "severity": "Disqualifier",
+    "page": 1,
+    "section": "1.3",
+    "requirement": "Clear mandatory review before scoring",
+    "verbatim_quote": "A response that fails a mandatory requirement in sections 1.1, 2.1, 2.2, 4.1, or 4.2 will be excluded before scored evaluation.",
+    "required_proof": "Signed eligibility review covering sections 1.1, 2.1, 2.2, 4.1, and 4.2.",
+    "go_no_go": "No-Go if any listed mandatory requirement is unmet."
+  },
+  {
+    "id": "R04",
+    "category": "Security",
+    "severity": "Disqualifier",
+    "page": 2,
+    "section": "2.1",
+    "requirement": "Current SOC 2 Type II report in scope",
+    "verbatim_quote": "Submit an independent SOC 2 Type II report covering the proposed production service, with an examination period end date within 12 months preceding the submission deadline.",
+    "required_proof": "Independent report with the proposed production service in scope and the examination end date.",
+    "go_no_go": "No-Go if the report is missing, out of scope, or outside the 12-month window."
+  },
+  {
+    "id": "R05",
+    "category": "Security",
+    "severity": "Disqualifier",
+    "page": 2,
+    "section": "2.2",
+    "requirement": "US-only storage and processing",
+    "verbatim_quote": "All customer content, including production records, backups, disaster recovery copies, and diagnostic logs containing customer content, must be stored and processed exclusively within the United States.",
+    "required_proof": "Region settings and service dependencies covering production, backups, disaster recovery, and content-bearing logs.",
+    "go_no_go": "No-Go if any in-scope customer content is stored or processed outside the United States."
+  },
+  {
+    "id": "R06",
+    "category": "Service",
+    "severity": "Deduction",
+    "page": 2,
+    "section": "2.3",
+    "requirement": "Commit to 99.95% monthly availability",
+    "verbatim_quote": "The purchaser awards full availability points under Service Reliability for a contractual commitment to 99.95% monthly production availability.",
+    "required_proof": "Proposed SLA clause, measurement formula, exclusions, and service-credit schedule.",
+    "go_no_go": "Account for a lower availability score if the agreement offers less than 99.95%."
+  },
+  {
+    "id": "R07",
+    "category": "Security",
+    "severity": "Evidence Needed",
+    "page": 2,
+    "section": "2.4",
+    "requirement": "Map data flows and subprocessors",
+    "verbatim_quote": "Provide a data-flow diagram showing the production region, backup region, and each subprocessor that handles customer content.",
+    "required_proof": "Data-flow diagram, production and backup regions, and subprocessor list with locations and data categories.",
+    "go_no_go": "Hold for security review until every customer-content flow is mapped."
+  },
+  {
+    "id": "R08",
+    "category": "Commercial",
+    "severity": "Evidence Needed",
+    "page": 3,
+    "section": "3.1",
+    "requirement": "Model the five weighted scoring criteria",
+    "verbatim_quote": "Scored criteria are Technical Fit 35 points, Security and Privacy 25 points, Service Reliability 15 points, Implementation 10 points, and Total Cost 15 points.",
+    "required_proof": "Internal scorecard with a named evidence owner for each of the five criteria.",
+    "go_no_go": "Review the estimated score after mandatory gates clear and identify gaps in the highest-weight criteria."
+  },
+  {
+    "id": "R09",
+    "category": "Commercial",
+    "severity": "Evidence Needed",
+    "page": 3,
+    "section": "3.2",
+    "requirement": "Provide a three-year USD price schedule",
+    "verbatim_quote": "Provide a three-year USD price schedule that itemizes subscription, implementation, data migration, support, and all usage-based fees.",
+    "required_proof": "Pricing workbook with one-time and recurring costs, usage thresholds and rates, and separate tax amounts.",
+    "go_no_go": "Hold for finance review until totals reconcile to the stated volumes and fee assumptions."
+  },
+  {
+    "id": "R10",
+    "category": "Commercial",
+    "severity": "Deduction",
+    "page": 3,
+    "section": "3.3",
+    "requirement": "Cap annual renewal increases at 5%",
+    "verbatim_quote": "Offers that cap any annual renewal price increase at 5% are eligible for the full renewal protection score within Total Cost.",
+    "required_proof": "Matching renewal cap language in the price schedule and draft order form.",
+    "go_no_go": "Account for a lower renewal protection score if the cap exceeds 5% or is missing."
+  },
+  {
+    "id": "R11",
+    "category": "Submission",
+    "severity": "Disqualifier",
+    "page": 4,
+    "section": "4.1",
+    "requirement": "Meet the portal deadline and channel",
+    "verbatim_quote": "The completed response must be received through the procurement portal by 5:00 p.m. Eastern Time on Thursday, March 18, 2027.",
+    "required_proof": "Final procurement portal receipt showing submission before or at the Eastern Time cutoff.",
+    "go_no_go": "No-Go if the receipt is late or the response was submitted outside the portal."
+  },
+  {
+    "id": "R12",
+    "category": "Submission",
+    "severity": "Disqualifier",
+    "page": 4,
+    "section": "4.2",
+    "requirement": "Submit all three files separately",
+    "verbatim_quote": "Upload one searchable narrative PDF, one completed pricing XLSX workbook, and one signed declarations PDF as separate files.",
+    "required_proof": "Searchable narrative PDF, completed pricing XLSX, and signed declarations PDF in the final file manifest.",
+    "go_no_go": "No-Go if a mandatory file is missing or fails its required format."
+  },
+  {
+    "id": "R13",
+    "category": "Commercial",
+    "severity": "Evidence Needed",
+    "page": 4,
+    "section": "4.3",
+    "requirement": "Complete the contract exceptions register",
+    "verbatim_quote": "List each proposed contract exception by clause number in the exceptions register, or mark the register None.",
+    "required_proof": "Clause-specific exception register with replacement text and reasons, or an entry of None.",
+    "go_no_go": "Hold for contract review and mark No-Go if an exception affects a mandatory requirement."
+  },
+  {
+    "id": "R14",
+    "category": "Submission",
+    "severity": "Evidence Needed",
+    "page": 4,
+    "section": "4.4",
+    "requirement": "Retain and verify the portal receipt",
+    "verbatim_quote": "Save the portal receipt showing the response ID, submission timestamp, and file manifest for your records.",
+    "required_proof": "Saved receipt with response ID, timestamp, and manifest matching the final package.",
+    "go_no_go": "Keep submission unconfirmed until the receipt and manifest are verified."
+  }
+]

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Inspect a fictional SaaS RFP, trace mandatory requirements to their source pages, and preview the RFP Guard toolkit.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
+  <title>RFP Guard | Bid review toolkit</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script src="sample/demo-data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="shell nav" aria-label="Main navigation">
+      <a class="brand" href="#main"><span class="brand-mark" aria-hidden="true">✓</span> RFP Guard</a>
+      <div class="nav-links"><a href="#demo">Sample</a><a href="#toolkit">Toolkit</a><a href="#pricing">Pricing</a></div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="shell hero-grid">
+        <div>
+          <p class="kicker"><span></span> Bid review toolkit for IT suppliers</p>
+          <h1 id="hero-title">Find the clauses<br class="desktop-break"> that can cost<br class="desktop-break"> you the bid.</h1>
+          <p class="hero-copy">Trace mandatory requirements to the exact page, see what proof is missing, and make the Go/No-Go call before the deadline.</p>
+          <div class="hero-actions"><a class="button primary" href="#demo">Explore the sample <span aria-hidden="true">↓</span></a><a class="hero-link" href="#pricing">See pricing <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <aside class="hero-file" aria-label="Fictional RFP sample summary">
+          <div class="file-top"><span>RFP-2026-CLD-041</span><span>FICTIONAL SAMPLE</span></div>
+          <div class="file-body">
+            <p class="file-title">Cloud service desk</p>
+            <p class="file-subtitle">IT / SaaS procurement</p>
+            <div class="file-line"><span>Requirements reviewed</span><strong id="hero-count">—</strong></div>
+            <div class="file-line"><span>Potential disqualifiers</span><strong id="hero-gates">—</strong></div>
+            <div class="file-line"><span>Source pages</span><strong id="hero-pages">—</strong></div>
+          </div>
+          <div class="file-bottom"><span aria-hidden="true">↳</span> Every sample row links to its source.</div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="demo" class="shell section" aria-labelledby="demo-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Interactive sample · 60-second review</p>
+          <h2 id="demo-title">Compliance &amp; Risk Matrix</h2>
+          <p>Start with disqualifiers. Select a requirement to see the exact clause, required proof, and decision check.</p>
+        </div>
+        <a class="text-link" href="sample/rfp.md" download>Download full sample RFP <span aria-hidden="true">↓</span></a>
+      </div>
+      <noscript><p class="notice">Enable JavaScript to browse the matrix. The sample RFP above is available as a Markdown download.</p></noscript>
+      <div class="workbench">
+        <div class="matrix">
+          <div class="filter-bar" role="group" aria-label="Filter by severity">
+            <button type="button" data-filter="All" aria-pressed="true">All</button>
+            <button type="button" data-filter="Disqualifier" aria-pressed="false">Disqualifiers</button>
+            <button type="button" data-filter="Deduction" aria-pressed="false">Deductions</button>
+            <button type="button" data-filter="Evidence Needed" aria-pressed="false">Evidence</button>
+          </div>
+          <p id="results-count" class="results-count" role="status"></p>
+          <ul id="matrix-rows" class="matrix-rows" aria-label="Requirements"></ul>
+        </div>
+        <div class="source-column">
+          <article id="source" aria-labelledby="source-title" class="source">
+            <div class="source-top"><p class="eyebrow">Source evidence</p><span id="source-location"></span></div>
+            <h3 id="source-title" tabindex="-1"></h3>
+            <blockquote><p><mark id="source-quote"></mark></p></blockquote>
+            <details id="source-context"><summary>Read the full section</summary><div id="source-paragraphs"></div></details>
+            <dl class="evidence">
+              <dt>Required proof</dt><dd id="source-proof"></dd>
+              <dt>Go/No-Go check</dt><dd id="source-decision"></dd>
+            </dl>
+          </article>
+        </div>
+      </div>
+      <div class="export-bar">
+        <p>Free sample exports include all requirements and source quotes.</p>
+        <div class="button-row"><button id="copy-md" class="button secondary" type="button">Copy Markdown</button><button id="download-csv" class="button secondary" type="button">Download sample CSV <span aria-hidden="true">↓</span></button></div>
+        <p id="export-status" class="status" role="status"></p>
+        <label id="manual-copy" hidden>Copy the Markdown below<textarea id="manual-markdown" rows="5" readonly></textarea></label>
+      </div>
+    </section>
+
+    <section id="toolkit" class="toolkit section" aria-labelledby="toolkit-title">
+      <div class="shell">
+        <p class="eyebrow">Toolkit preview</p>
+        <h2 id="toolkit-title">Run the same review on your own RFP.</h2>
+        <p class="section-intro">Use your own approved AI tool, including an offline model. No confidential RFP upload to a third-party server is required.</p>
+        <div class="cards toolkit-grid">
+          <article class="card"><div class="icon-token" aria-hidden="true">▤</div><h3>Compliance matrix</h3><p>Track severity, source page and section, verbatim quote, evidence owner, and decision status.</p><div class="card-links"><a href="templates/compliance-matrix.csv" download>CSV template ↓</a><a href="templates/compliance-matrix.md" download>Markdown ↓</a></div></article>
+          <article class="card">
+            <div class="icon-token" aria-hidden="true">✓</div><h3>Go/No-Go review</h3>
+            <p>Resolve mandatory gates, assign deadlines for missing evidence, and record the bid decision.</p>
+            <details class="preview"><summary>Preview the decision rules</summary>
+              <ul><li><strong>Go</strong> when verified gates pass and submission is feasible.</li><li><strong>Hold</strong> when open gates can still be verified by your internal deadline.</li><li><strong>No-Go</strong> when a mandatory gate fails or on-time submission is infeasible.</li></ul>
+            </details>
+            <div class="card-links"><a href="templates/go-no-go.md" download>Review sheet ↓</a></div>
+          </article>
+          <article class="card">
+            <div class="icon-token" aria-hidden="true">›_</div><h3>Two AI review prompts</h3>
+            <p>Build the first matrix from page-marked text, then audit its quotes, citations, and missing clauses.</p>
+            <details class="preview"><summary>Preview the prompts</summary>
+              <p><strong>Extract requirements.</strong> Copy a contiguous verbatim quote that supports each row. Cite the document and version, printed page and section.</p>
+              <p><strong>Audit the matrix.</strong> For every matrix row, verify that the quote matches a contiguous passage verbatim on the stated page in the stated document version.</p>
+            </details>
+            <div class="card-links"><a href="templates/ai-prompts.md" download>Prompt pack ↓</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="shell section" aria-labelledby="pricing-title">
+      <p class="eyebrow">Early Access · Priced Interest Check</p>
+      <h2 id="pricing-title">Choose the pack for your work.</h2>
+      <p class="section-intro">Both packs are self-serve digital downloads, with no win or contract award guarantees. No bid writing, managed uploads, or payment card collection. Prices are in USD.</p>
+      <div class="cards pricing-grid">
+        <article class="card plan">
+          <h3>Single Team Pack</h3><p class="price">$79 <span>one-time</span></p>
+          <p>For one organization’s internal bid team.</p>
+          <ul><li>Compliance matrix in CSV and Markdown</li><li>Go/No-Go review sheet and two AI prompts</li><li>Worked SaaS RFP sample</li><li>Reuse across your own team’s bids</li></ul>
+          <button type="button" class="button secondary choose-plan" data-plan="single">Register interest at $79</button>
+        </article>
+        <article class="card plan consultant">
+          <h3>Consultant Multi-Client Pack</h3><p class="price">$149 <span>one-time</span></p>
+          <p>For one consultant or consultancy serving multiple clients.</p>
+          <ul><li>Everything in the Single Team Pack</li><li>Reuse across multiple client engagements</li><li>Share completed client-specific outputs</li><li>Editable blank templates excluded from resale or redistribution</li></ul>
+          <button type="button" class="button primary choose-plan" data-plan="consultant">Register interest at $149</button>
+        </article>
+      </div>
+      <div id="interest" class="interest">
+        <div><h3>Register priced interest</h3><p id="interest-note">Local preview. The recipient is awaiting configuration. You can copy a price-specific expression of interest.</p></div>
+        <form id="intent-form" aria-describedby="interest-note">
+          <div class="field"><label for="intent-plan">Pack</label><select id="intent-plan" required><option value="single">Single Team · $79</option><option value="consultant">Consultant Multi-Client · $149</option></select></div>
+          <div class="field"><label for="intent-timing">Next bid deadline</label><select id="intent-timing"><option value="Unspecified">Prefer not to say</option><option value="Within 30 days">Within 30 days</option><option value="More than 30 days away">More than 30 days away</option><option value="No active bid">No active bid</option></select></div>
+          <button type="submit" class="button secondary" id="intent-action">Prepare interest message</button>
+        </form>
+        <p id="intent-status" class="status" role="status"></p>
+        <label id="intent-preview" hidden>Interest message<textarea id="intent-message" rows="4" readonly></textarea></label>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="shell"><strong>RFP Guard</strong><span>Fictional procurement sample · Self-serve bid review toolkit</span></div></footer>
+</body>
+</html>
